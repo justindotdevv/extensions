@@ -52,6 +52,13 @@ export const capture: MenuItem = {
       icon: "󰃉",
       command: "pkill hyprpicker || hyprpicker -a",
     },
+    {
+      id: "text",
+      name: "Text",
+      icon: "󰴑",
+      command: "omarchy-capture-text-extraction",
+
+    }
   ],
 };
 
