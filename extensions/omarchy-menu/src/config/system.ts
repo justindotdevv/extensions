@@ -12,12 +12,12 @@ export const system: MenuItem = {
       icon: "󱄄",
       command: "omarchy-launch-screensaver force",
     },
-    { 
-			id: "lock",
-			name: "Lock",
-			icon: "",
-			command: "omarchy-lock-screen"
-		},
+    {
+      id: "lock",
+      name: "Lock",
+      icon: "",
+      command: "omarchy-system-lock"
+    },
     {
       id: "suspend",
       name: "Suspend",
